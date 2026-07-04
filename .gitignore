@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+.pnpm-store/
+dist/
+out/
+coverage/
+.turbo/
+*.log
+
+# Reference projects are reproducible from reference/README.md and are not shipped.
+reference/*/
+
